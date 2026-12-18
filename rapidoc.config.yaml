@@ -2,7 +2,7 @@
 site:
   title: "My Developer Portal"
   description: "Official developer portal and interactive API reference."
-  # url: "https://developers.example.com"   # canonical links and sitemap; a path (https://example.com/developers) is where the portal is served
+  # url: "https://developers.example.com"   # needed for canonical links and the sitemap; a path (https://example.com/developers) is where the portal is served
   # image: "/social-card.png"               # preview image for shared links (needs url)
   banner:
     message: "🎉 Welcome to our brand new developer portal!"
@@ -19,6 +19,7 @@ theme:
 
 # Row 1 of the header: links and menus right of the search
 header:
+  # tabs: sidebar   # list the navigation tabs above the sidebar instead of in a second header row
   links:
     - label: "Solutions"
       items:
@@ -38,6 +39,10 @@ header:
 navigation:
   - label: "Documentation"
     icon: "book"
+    # A tab can show its own logo in the header on its pages:
+    # logo:
+    #   src: { light: "/logo-light.svg", dark: "/logo-dark.svg" }
+    #   badge: "v2"
     items:
       - label: "Guides"
         items:
@@ -59,12 +64,14 @@ apis:
 #     - "./specs/api-v2.yaml"
 #     - "./specs/api-v1.yaml"
 
-# Arazzo workflow files: drawn by {% workflow file="<id>" /%} in docs pages and exported as MCP
+# Arazzo workflow files: drawn by {% workflow document="<id>" /%} in docs pages and exported as MCP
 # tools. A source description named like an API id resolves against that API's spec.
 # workflows:
 #   - file: "./workflows/checkout.arazzo.yaml"
 
 rapidoc:
+  # A RapiDoc theme for the API reference, with its own surfaces as well as its accent:
+  # theme: amber   # ember | carbon | cobalt | jade | indigo | amber
   render-style: "focused"
   schema-style: "tree"
 

@@ -31,12 +31,12 @@ Validate schema payloads against the sandbox environment before going live.
 
 Any operation from your specs can be embedded live in a guide (`spec` is the API's `id` in `rapidoc.config.yaml`):
 
-{% api-operation spec="core" path="/items" method="get" /%}
+{% api-operation api="core" path="/items" method="get" /%}
 
 ## Code Examples
 
 {% tabs %}
-{% tab name="JavaScript" %}
+{% tab label="JavaScript" %}
 ```javascript
 const res = await fetch('https://api.example.com/v1/items', {
   headers: { Authorization: 'Bearer YOUR_TOKEN' }
@@ -45,7 +45,7 @@ const items = await res.json();
 ```
 {% /tab %}
 
-{% tab name="Python" %}
+{% tab label="Python" %}
 ```python
 import requests
 
@@ -56,7 +56,7 @@ items = res.json()
 ```
 {% /tab %}
 
-{% tab name="cURL" %}
+{% tab label="cURL" %}
 ```bash
 curl -H "Authorization: Bearer YOUR_TOKEN" https://api.example.com/v1/items
 ```

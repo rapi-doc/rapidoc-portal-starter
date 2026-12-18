@@ -14,10 +14,10 @@
     "node": ">=22.12.0"
   },
   "dependencies": {
-    "@rapidoc/cli": "^0.1.4",
-    "@rapidoc/server": "^0.1.4"
+    "@rapidoc/cli": "^1.1.0",
+    "@rapidoc/server": "^1.1.0"
   },
   "devDependencies": {
-    "@rapidoc/portal": "^0.1.4"
+    "@rapidoc/portal": "^1.1.0"
   }
 }
